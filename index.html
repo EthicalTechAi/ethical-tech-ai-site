@@ -1,0 +1,258 @@
+  <!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Ethical Tech AI | Learning Platform Portfolio</title>
+
+  <style>
+    /* This controls the overall look of the page */
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background: #f7f4ef;
+      color: #1f2933;
+      line-height: 1.6;
+    }
+
+    /* This keeps each section from stretching too wide */
+    .container {
+      width: 90%;
+      max-width: 1100px;
+      margin: 0 auto;
+    }
+
+    /* Header / navigation */
+    header {
+      background: #111827;
+      color: white;
+      padding: 20px 0;
+    }
+
+    nav {
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      flex-wrap: wrap;
+      gap: 15px;
+    }
+
+    .logo {
+      font-size: 24px;
+      font-weight: bold;
+    }
+
+    nav a {
+      color: white;
+      text-decoration: none;
+      margin-left: 18px;
+      font-size: 15px;
+    }
+
+    /* Hero section */
+    .hero {
+      padding: 80px 0;
+      background: linear-gradient(135deg, #111827, #374151);
+      color: white;
+      text-align: center;
+    }
+
+    .hero h1 {
+      font-size: 44px;
+      margin-bottom: 15px;
+    }
+
+    .hero p {
+      font-size: 20px;
+      max-width: 760px;
+      margin: 0 auto 30px;
+    }
+
+    .button {
+      display: inline-block;
+      background: #f2c94c;
+      color: #111827;
+      padding: 14px 24px;
+      border-radius: 30px;
+      text-decoration: none;
+      font-weight: bold;
+    }
+
+    /* General section styling */
+    section {
+      padding: 60px 0;
+    }
+
+    section h2 {
+      text-align: center;
+      font-size: 32px;
+      margin-bottom: 15px;
+    }
+
+    .section-intro {
+      text-align: center;
+      max-width: 720px;
+      margin: 0 auto 35px;
+      font-size: 18px;
+    }
+
+    /* Card layout */
+    .card-grid {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(240px, 1fr));
+      gap: 22px;
+    }
+
+    .card {
+      background: white;
+      padding: 25px;
+      border-radius: 18px;
+      box-shadow: 0 8px 20px rgba(0, 0, 0, 0.08);
+    }
+
+    .card h3 {
+      margin-top: 0;
+      color: #111827;
+    }
+
+    /* Portfolio section */
+    .portfolio {
+      background: #ebe7df;
+    }
+
+    /* Call-to-action section */
+    .cta {
+      background: #111827;
+      color: white;
+      text-align: center;
+    }
+
+    .cta p {
+      max-width: 700px;
+      margin: 0 auto 25px;
+      font-size: 18px;
+    }
+
+    footer {
+      background: #0b1120;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      font-size: 14px;
+    }
+
+    /* Makes the page look better on phones */
+    @media (max-width: 700px) {
+      .hero h1 {
+        font-size: 34px;
+      }
+
+      .hero p {
+        font-size: 18px;
+      }
+
+      nav {
+        flex-direction: column;
+      }
+
+      nav a {
+        margin: 0 8px;
+      }
+    }
+  </style>
+</head>
+
+<body>
+  <header>
+    <div class="container">
+      <nav>
+        <div class="logo">Ethical Tech AI</div>
+        <div>
+          <a href="#offers">Offers</a>
+          <a href="#portfolio">Portfolio</a>
+          <a href="#contact">Contact</a>
+        </div>
+      </nav>
+    </div>
+  </header>
+
+  <main>
+    <section class="hero">
+      <div class="container">
+        <h1>Learn AI Without Losing Your Humanity</h1>
+        <p>
+          Ethical Tech AI helps beginners, creatives, small business owners, educators, and community leaders use AI with clarity, confidence, and care.
+        </p>
+        <a class="button" href="#contact">Work With Me</a>
+      </div>
+    </section>
+
+    <section id="offers">
+      <div class="container">
+        <h2>What I Teach</h2>
+        <p class="section-intro">
+          Simple, practical AI education for people who want to save time, build skills, grow businesses, and use technology responsibly.
+        </p>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>28-Day AI Challenge</h3>
+            <p>A beginner-friendly program that helps students use AI for content, planning, business, wellness, and everyday productivity.</p>
+          </div>
+
+          <div class="card">
+            <h3>AI for Small Business</h3>
+            <p>Training for entrepreneurs who want help with marketing, customer service, digital products, and business systems.</p>
+          </div>
+
+          <div class="card">
+            <h3>AI for Creatives</h3>
+            <p>Support for artists, writers, filmmakers, and community organizers who want to use AI without replacing their voice.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="portfolio" class="portfolio">
+      <div class="container">
+        <h2>Learning Platform Portfolio</h2>
+        <p class="section-intro">
+          This portfolio highlights the kinds of lessons, tools, workshops, and digital learning experiences I create through Ethical Tech AI.
+        </p>
+
+        <div class="card-grid">
+          <div class="card">
+            <h3>Beginner AI Lessons</h3>
+            <p>Plain-language lessons that explain AI concepts without overwhelming students with technical language.</p>
+          </div>
+
+          <div class="card">
+            <h3>Worksheets & Printables</h3>
+            <p>Guided activities that help learners apply AI tools to real projects, businesses, and creative goals.</p>
+          </div>
+
+          <div class="card">
+            <h3>Workshops & Bootcamps</h3>
+            <p>Live and self-paced training programs for people who want structure, accountability, and practical outcomes.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section id="contact" class="cta">
+      <div class="container">
+        <h2>Ready to Learn AI the Ethical Way?</h2>
+        <p>
+          Whether you are building a business, launching a course, creating content, or serving your community, Ethical Tech AI can help you use AI as a tool for empowerment.
+        </p>
+        <a class="button" href="mailto:amberwrites75@gmail.com">Contact Me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer>
+    <p>© 2026 Ethical Tech AI. Built with purpose, creativity, and care.</p>
+  </footer>
+</body>
+</html>
+
