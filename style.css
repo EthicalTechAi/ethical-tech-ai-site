@@ -486,3 +486,203 @@ button.button { cursor: pointer; font-family: inherit; }
   .sheet { border: none; padding: 0; max-width: none; }
   .lines div { height: 30px; }
 }
+
+/* ---------- Warmth and color (Dec 2026 refresh) ---------- */
+:root {
+  --sage: #e3eadf;
+  --gold-soft: #f6d58a;
+  --clay-deep: #7c3519;
+  --amber: #c97a35;
+}
+
+/* Soft paper-grain texture used on the colored bands */
+.hero, .page-hero, .celebrate, .cta { position: relative; overflow: hidden; }
+.hero::before, .page-hero::before, .celebrate::before, .cta::before {
+  content: "";
+  position: absolute;
+  inset: 0;
+  background-image: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' width='220' height='220'%3E%3Cfilter id='n'%3E%3CfeTurbulence type='fractalNoise' baseFrequency='.85' numOctaves='3' stitchTiles='stitch'/%3E%3C/filter%3E%3Crect width='100%25' height='100%25' filter='url(%23n)' opacity='.55'/%3E%3C/svg%3E");
+  opacity: 0.09;
+  mix-blend-mode: overlay;
+  pointer-events: none;
+}
+.hero .container, .page-hero .container, .celebrate .container, .cta .container { position: relative; z-index: 1; }
+
+/* Hero banner */
+.hero {
+  background:
+    radial-gradient(ellipse at 20% 0%, rgba(246, 213, 138, 0.18), transparent 55%),
+    radial-gradient(ellipse at 90% 100%, rgba(168, 77, 42, 0.35), transparent 50%),
+    var(--green);
+  padding: 90px 0 140px;
+}
+.eyebrow {
+  text-transform: uppercase;
+  letter-spacing: 0.14em;
+  font-size: 15px !important;
+  font-weight: 700;
+  color: var(--gold-soft);
+  margin: 0 auto 18px !important;
+}
+.banner-title {
+  font-size: 58px !important;
+  max-width: 900px;
+  margin: 0 auto 22px !important;
+  letter-spacing: -0.01em;
+}
+.banner-title em {
+  font-style: italic;
+  color: var(--gold-soft);
+  background: linear-gradient(transparent 70%, rgba(246, 213, 138, 0.25) 70%);
+  padding: 0 4px;
+}
+.button.gold { background: var(--gold-soft); border-color: var(--gold-soft); color: var(--green-dark); }
+.button.gold:hover, .button.gold:focus { background: #f2c94c; border-color: #f2c94c; }
+
+/* Hand-drawn botanical line art */
+.sprig {
+  position: absolute;
+  color: var(--gold-soft);
+  opacity: 0.45;
+  width: 150px;
+  height: 325px;
+  pointer-events: none;
+}
+.sprig.left { left: 2%; bottom: 40px; transform: rotate(-12deg); }
+.sprig.right { right: 2%; top: 20px; transform: rotate(168deg); }
+.sprig.small { right: 3%; bottom: -60px; width: 110px; height: 240px; opacity: 0.35; transform: rotate(10deg); }
+.sprig.faint { color: var(--clay); opacity: 0.12; right: 4%; top: 10px; width: 180px; height: 390px; }
+
+/* Wavy dividers between bands */
+.wave { position: absolute; left: 0; right: 0; bottom: -1px; height: 60px; line-height: 0; z-index: 1; }
+.wave svg { width: 100%; height: 100%; display: block; }
+.wave-clay path { fill: var(--clay-deep); }
+.wave-cream path { fill: var(--cream); }
+
+/* Celebratory bootcamp band: warm sunrise, fresh-start feel */
+.celebrate {
+  color: var(--white);
+  text-align: center;
+  padding: 70px 0 120px;
+  background:
+    radial-gradient(ellipse at 50% 112%, rgba(246, 213, 138, 0.75) 0%, rgba(246, 213, 138, 0) 48%),
+    repeating-conic-gradient(from -90deg at 50% 112%, rgba(255, 255, 255, 0.05) 0deg 2deg, transparent 2deg 9deg),
+    linear-gradient(175deg, var(--clay-deep) 0%, var(--clay) 50%, var(--amber) 100%);
+}
+.celebrate h2 { color: var(--white); font-size: 46px; margin-bottom: 14px; }
+.celebrate .lead { max-width: 680px; margin: 0 auto 28px; font-size: 20px; }
+.badge-pill {
+  display: inline-block;
+  background: var(--gold-soft);
+  color: var(--clay-deep);
+  font-weight: 700;
+  letter-spacing: 0.06em;
+  text-transform: uppercase;
+  font-size: 14px;
+  padding: 7px 18px;
+  border-radius: 30px;
+  margin-bottom: 18px;
+}
+.celebrate .facts li {
+  background: rgba(255, 255, 255, 0.14);
+  border: 1px solid rgba(255, 255, 255, 0.45);
+  color: var(--white);
+}
+.celebrate .days {
+  list-style: none;
+  padding: 0;
+  margin: 0 0 8px;
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(180px, 1fr));
+  gap: 16px;
+}
+.celebrate .days li {
+  background: var(--cream);
+  color: var(--ink);
+  border: none;
+  border-radius: 16px;
+  padding: 22px 18px 20px;
+  text-align: left;
+  box-shadow: 0 10px 24px rgba(60, 20, 5, 0.22);
+}
+.celebrate .days .num {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 38px;
+  height: 38px;
+  border-radius: 50%;
+  background: var(--green);
+  color: var(--gold-soft);
+  font-family: "Fraunces", Georgia, serif;
+  font-weight: 700;
+  font-size: 19px;
+  margin-bottom: 10px;
+}
+.celebrate .days strong { display: block; color: var(--clay-dark); font-size: 16px; text-transform: uppercase; letter-spacing: 0.05em; margin-bottom: 2px; }
+.celebrate .who { color: var(--white); }
+.celebrate .who strong { color: var(--gold-soft); }
+.celebrate .price-box {
+  position: relative;
+  background: var(--cream);
+  color: var(--ink);
+  border: 3px solid var(--gold-soft);
+  box-shadow: 0 0 0 8px rgba(246, 213, 138, 0.25), 0 18px 40px rgba(60, 20, 5, 0.3);
+}
+.price-star { position: absolute; width: 34px; height: 34px; color: var(--clay); top: 18px; }
+.price-star.left { left: 18px; }
+.price-star.right { right: 18px; }
+.burst { position: absolute; color: var(--gold-soft); opacity: 0.55; pointer-events: none; }
+.burst.b1 { width: 70px; height: 70px; left: 7%; top: 60px; }
+.burst.b2 { width: 44px; height: 44px; right: 9%; top: 120px; }
+.burst.b3 { width: 56px; height: 56px; right: 14%; bottom: 160px; opacity: 0.4; }
+
+/* Small leaf ornament above section titles */
+.ornament { display: flex; align-items: center; justify-content: center; gap: 12px; color: var(--clay); margin-bottom: 10px; }
+.ornament span { height: 1px; width: 60px; background: var(--clay); opacity: 0.5; }
+.ornament svg { width: 28px; height: 28px; }
+
+/* Line icons on cards */
+.icon {
+  display: inline-flex;
+  align-items: center;
+  justify-content: center;
+  width: 54px;
+  height: 54px;
+  border-radius: 50%;
+  background: var(--sand);
+  color: var(--clay);
+  margin-bottom: 14px;
+}
+.icon svg { width: 28px; height: 28px; }
+.card { border-top: 4px solid var(--clay); box-shadow: 0 6px 18px rgba(38, 48, 43, 0.06); }
+.portfolio .card { border-top-color: var(--green); }
+.portfolio .icon { background: var(--sage); color: var(--green); }
+
+/* Color bands to break up white space */
+.portfolio { background: var(--sage); }
+.values-band { position: relative; overflow: hidden; background: var(--sand); }
+.values-band .container { position: relative; z-index: 1; }
+
+/* Inner page banners */
+.page-hero {
+  background:
+    radial-gradient(ellipse at 15% 0%, rgba(246, 213, 138, 0.16), transparent 55%),
+    var(--green);
+}
+.page-hero:has(.wave) { padding-bottom: 100px; }
+
+@media (max-width: 700px) {
+  .hero { padding: 60px 0 110px; }
+  .banner-title { font-size: 38px !important; }
+  .celebrate h2 { font-size: 34px; }
+  .celebrate .lead { font-size: 18px; }
+  .sprig.left, .sprig.right { width: 90px; height: 195px; opacity: 0.3; }
+  .sprig.left { left: -20px; bottom: 30px; }
+  .sprig.right { right: -20px; top: 0; }
+  .burst.b1 { left: 2%; top: 30px; width: 46px; height: 46px; }
+  .burst.b2, .burst.b3 { display: none; }
+  .celebrate .days li { display: grid; grid-template-columns: 46px 1fr; column-gap: 12px; padding: 16px; }
+  .celebrate .days .num { grid-row: span 2; margin-bottom: 0; }
+  .wave { height: 36px; }
+}
