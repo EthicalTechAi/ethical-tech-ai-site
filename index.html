@@ -281,6 +281,24 @@
       margin: 0;
     }
 
+    .sale {
+      display: inline-block;
+      background: var(--clay);
+      color: var(--white);
+      font-weight: 700;
+      font-size: 15px;
+      border-radius: 20px;
+      padding: 4px 14px;
+      margin-bottom: 10px;
+    }
+
+    .price-box .was {
+      color: var(--muted);
+      font-size: 28px;
+      font-weight: 600;
+      margin-right: 6px;
+    }
+
     .price-box .small {
       color: var(--muted);
       font-size: 16px;
@@ -428,8 +446,9 @@
         </p>
 
         <div class="price-box">
-          <p class="price">$67</p>
-          <p class="small">Early price through December 15. Then $97.</p>
+          <span class="sale">Launch sale: through Monday, Dec 7</span>
+          <p class="price"><s class="was">$97</s> $5</p>
+          <p class="small">After the sale: $67 early price through December 15. Then $97.</p>
           <!-- SIGN-UP LINK: Square checkout for the bootcamp -->
           <a class="button" href="https://square.link/u/onLG9qIV">Save My Seat</a>
         </div>
