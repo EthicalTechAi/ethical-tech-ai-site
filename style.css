@@ -762,3 +762,38 @@ button.button { cursor: pointer; font-family: inherit; }
   .value-item { grid-template-columns: 52px 1fr; padding: 22px 0; }
   .value-num { font-size: 38px; }
 }
+
+/* Book page */
+.book-wrap {
+  display: grid;
+  grid-template-columns: minmax(220px, 360px) 1fr;
+  gap: 40px;
+  align-items: start;
+}
+.book-cover {
+  width: 100%;
+  height: auto;
+  border-radius: 6px;
+  box-shadow: 0 12px 30px rgba(38, 48, 43, 0.18);
+}
+.small-cover { max-width: 200px; margin: 0 auto 24px; display: block; }
+.book-author { font-family: "Fraunces", Georgia, serif; font-size: 22px; color: var(--green-dark); margin-top: 0; }
+.small-print { color: var(--muted); font-size: 15px; }
+.book-buy { margin: 26px 0 0; }
+.code-box { margin-top: 26px; padding-top: 20px; border-top: 1px solid var(--line); text-align: left; }
+.code-box label { display: block; font-weight: 700; margin-bottom: 8px; }
+.code-row { display: flex; gap: 10px; flex-wrap: wrap; }
+.code-row input {
+  flex: 1 1 160px;
+  font: inherit;
+  padding: 12px 14px;
+  border: 1px solid var(--line);
+  border-radius: 12px;
+  text-transform: uppercase;
+}
+.code-row .button { font-size: 16px; padding: 12px 20px; cursor: pointer; }
+.code-msg { color: var(--clay-dark); font-size: 15px; margin: 8px 0 0; min-height: 1em; }
+@media (max-width: 760px) {
+  .book-wrap { grid-template-columns: 1fr; }
+  .book-cover:not(.small-cover) { max-width: 280px; margin: 0 auto; display: block; }
+}
