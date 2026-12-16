@@ -24,3 +24,9 @@ The site at https://ethicaltechai.com.
 - The bootcamp "Save My Seat" button is marked with a `SIGN-UP LINK` comment and goes to the Square checkout link.
 - Brand voice: warm, clear, non-technical, honest about AI's benefits and risks. No robot or neon "AI" imagery.
 - Don't add paid services, remove content, or change hosting/DNS without Amber's OK.
+
+## Book sales (Build It. Own It. Launch It.)
+- `book.html` is the sales page: $9.99 "Buy the Book" button (Square payment link) and a free-code box.
+- Free code is set near the bottom of `book.html` (`var FREE_CODE = "FREE99";`). Change the word in quotes to change the code.
+- In Square, set the payment link's "Redirect to a website after checkout" to `https://ethicaltechai.com/thank-you-book.html`.
+- `thank-you-book.html` has the download button. The PDF lives in `books/`. The code works on trust: this repo is public, so the PDF can be found here by anyone who looks.
