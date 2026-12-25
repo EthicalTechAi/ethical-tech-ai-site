@@ -31,6 +31,6 @@ The site at https://ethicaltechai.com.
 - In Square, set the payment link's "Redirect to a website after checkout" to `https://ethicaltechai.com/thank-you-book.html`.
 - `thank-you-book.html` has the download button. The PDF lives in `books/`. The code works on trust: this repo is public, so the PDF can be found here by anyone who looks.
 
-## Book sales (Your 2027 Business Roadmap)
+## Book sales (Your Business Roadmap)
 - Same setup as the first book: `roadmap-book.html` is the sales page ($9.99, code `FREE99`), `thank-you-roadmap-book.html` has the download button.
 - In Square, the payment link sends buyers to `https://ethicaltechai.com/thank-you-roadmap-book.html` after checkout.

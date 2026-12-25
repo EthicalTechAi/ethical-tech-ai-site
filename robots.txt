@@ -2,4 +2,4 @@ User-agent: *
 Disallow: /thank-you-book.html
 Disallow: /books/build-it-own-it-launch-it-bk7q4.pdf
 Disallow: /thank-you-roadmap-book.html
-Disallow: /books/your-2027-business-roadmap-rm8w3.pdf
+Disallow: /books/your-business-roadmap-rm8w3.pdf
