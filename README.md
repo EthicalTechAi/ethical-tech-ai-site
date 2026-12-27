@@ -34,3 +34,7 @@ The site at https://ethicaltechai.com.
 ## Book sales (Your Business Roadmap)
 - Same setup as the first book: `roadmap-book.html` is the sales page ($9.99, code `FREE99`), `thank-you-roadmap-book.html` has the download button.
 - In Square, the payment link sends buyers to `https://ethicaltechai.com/thank-you-roadmap-book.html` after checkout.
+
+## Book sales (Your 90-Day Marketing Plan)
+- Same setup: `marketing-plan-book.html` is the sales page ($9.99, code `FREE99`), `thank-you-marketing-plan-book.html` has the download button.
+- The Buy button is not on the page yet. When the Square link is ready, copy the button from `book.html`, and have Square send buyers to `https://ethicaltechai.com/thank-you-marketing-plan-book.html` after checkout.
