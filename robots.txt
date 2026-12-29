@@ -5,3 +5,5 @@ Disallow: /thank-you-roadmap-book.html
 Disallow: /thank-you-marketing-plan-book.html
 Disallow: /books/your-business-roadmap-rm8w3.pdf
 Disallow: /books/your-90-day-marketing-plan-dh7gr.pdf
+Disallow: /thank-you-first-website-book.html
+Disallow: /books/your-first-website-clto4.pdf
